@@ -1,0 +1,5 @@
+# TPM plugins are cloned on each machine
+plugins/
+
+# Resurrect/continuum saved sessions
+resurrect/
